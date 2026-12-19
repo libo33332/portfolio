@@ -36,11 +36,13 @@
     object-fit: contain;
     background: #000;
   }
-  .long-img {
+  .long-stack {
+    margin-top: 24px;
+  }
+  .long-stack img {
     display: block;
     width: 100%;
     height: auto;
-    margin-top: 24px;
   }
   .cases {
     display: grid;
@@ -58,7 +60,7 @@
   @media (max-width: 640px) {
     body { padding: 0; }
     .video-box { border-radius: 0; }
-    .long-img { margin-top: 0; }
+    .long-stack { margin-top: 0; }
     .cases { grid-template-columns: 1fr; gap: 0; margin-top: 0; }
     .case-img { border-radius: 0; }
   }
@@ -78,13 +80,16 @@
              oncontextmenu="return false;"></video>
     </div>
 
-    <!-- ===== 长图 ===== -->
-    <img class="long-img" src="long.jpg" alt="作品集长图" loading="lazy" draggable="false">
+    <!-- ===== 长图（上下两段 WebP） ===== -->
+    <div class="long-stack">
+      <img class="long-img" src="long-1.webp" alt="作品集长图（上）" width="1000" height="9729" loading="lazy" decoding="async" draggable="false">
+      <img class="long-img" src="long-2.webp" alt="作品集长图（下）" width="1000" height="9729" loading="lazy" decoding="async" draggable="false">
+    </div>
 
     <!-- ===== 底部并排案例长图 ===== -->
     <div class="cases">
-      <img class="case-img" src="case-1.jpg" alt="洗衣机产品详情长图" loading="lazy" draggable="false">
-      <img class="case-img" src="case-2.jpg" alt="电饭煲产品详情长图" loading="lazy" draggable="false">
+      <img class="case-img" src="case-1.webp" alt="洗衣机产品详情长图" width="1000" height="11942" loading="lazy" decoding="async" draggable="false">
+      <img class="case-img" src="case-2.webp" alt="电饭煲产品详情长图" width="1000" height="8810" loading="lazy" decoding="async" draggable="false">
     </div>
   </div>
 

@@ -42,10 +42,25 @@
     height: auto;
     margin-top: 24px;
   }
+  .cases {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    margin-top: 24px;
+    align-items: start;
+  }
+  .case-img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+  }
   @media (max-width: 640px) {
     body { padding: 0; }
     .video-box { border-radius: 0; }
     .long-img { margin-top: 0; }
+    .cases { grid-template-columns: 1fr; gap: 0; margin-top: 0; }
+    .case-img { border-radius: 0; }
   }
 </style>
 </head>
@@ -65,6 +80,12 @@
 
     <!-- ===== 长图 ===== -->
     <img class="long-img" src="long.jpg" alt="作品集长图" loading="lazy" draggable="false">
+
+    <!-- ===== 底部并排案例长图 ===== -->
+    <div class="cases">
+      <img class="case-img" src="case-1.jpg" alt="洗衣机产品详情长图" loading="lazy" draggable="false">
+      <img class="case-img" src="case-2.jpg" alt="电饭煲产品详情长图" loading="lazy" draggable="false">
+    </div>
   </div>
 
 <script>
